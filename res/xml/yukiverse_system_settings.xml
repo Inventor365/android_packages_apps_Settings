@@ -47,6 +47,17 @@
             android:summary="@string/pairip_activity_block_summary"
             android:defaultValue="false" />
 
+
+        <!-- Freeform Sidebar -->
+        <Preference
+            android:key="sidebar"
+            android:title="@string/sidebar_title"
+            android:summary="@string/sidebar_summary">
+            <intent
+                android:action="com.android.settings.action.IA_SETTINGS"
+                android:targetPackage="com.libremobileos.sidebar"
+                android:targetClass="com.libremobileos.sidebar.ui.sidebar.SidebarSettingsActivity" />
+        </Preference>
     </PreferenceCategory>
 
 </PreferenceScreen>

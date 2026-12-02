@@ -403,6 +403,8 @@
     <string name="app_downgrade_summary">Allow installing older versions of applications. Note that this may lead to crashes and data corruption.</string>
     <string name="pairip_activity_block_title">Block PairIP license verification</string>
     <string name="pairip_activity_block_summary">Prevent Play Store apps from launching the \"Get this app from Play\" screen when not installed by the Play Store</string>
+    <string name="sidebar_title">Freeform sidebar</string>
+    <string name="sidebar_summary">Quickly open apps in floating freeform windows from the screen edge</string>
 
     <!-- YukiVerse Launcher -->
     <string name="yukiverse_launcher_title">Launcher</string>
